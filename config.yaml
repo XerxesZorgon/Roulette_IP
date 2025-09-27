@@ -1,0 +1,41 @@
+last_image_path: C:/Users/johnx/Documents/Wild Peaches/working folders/Visual Image Processing/img/roulette-wheel-cleaned.png
+'Step 1: Grayscale + Blur':
+  blur: gaussian
+  clahe: 0.0
+'Step 2: Quantize':
+  k_levels: 5
+  spacing: even
+'Step 3: Gradient Filter':
+  grad_thresh_high: 60
+  grad_thresh_low: 20
+'Step 4: FRST Center':
+  alpha: 2.0
+  beta: 0.1
+  radius_max_frac: 0.8
+  radius_min_frac: 0.1
+  radius_steps: 10
+  refine_trim_frac: 0.1
+  refine_window: 5
+  std_dev: 3.0
+'Step 5: Unroll to Polar':
+  d_height: 500
+  d_width: 720
+  rmax_frac: 0.9
+  scaling: log
+'Step 6: Find Rings':
+  distance: 10
+  prominence: 0.08
+  smooth_poly: 3
+  smooth_window: 31
+  width: 5
+'Step 7: Find Ellipses (Polar Ridges)':
+  peak_dist: 10
+  peak_width: 3
+  per_angle_win: 5
+  polar_height: 400
+  polar_width: 720
+  prominence: 0.05
+  refine_window: 5
+  rmax_frac: 0.95
+  rmin_frac: 0.05
+  trim_frac: 0.1
